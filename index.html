@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Procurement Dashboard</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <h1>Procurement Dashboard</h1>
+      <p>Overview of purchase requests and spend</p>
+    </header>
+
+    <!-- KPI Cards -->
+    <section class="kpis">
+      <div class="card">
+        <h3>Total Requests</h3>
+        <p>125</p>
+      </div>
+      <div class="card">
+        <h3>Approved (%)</h3>
+        <p>68%</p>
+      </div>
+      <div class="card">
+        <h3>Pending Requests</h3>
+        <p>24</p>
+      </div>
+      <div class="card">
+        <h3>Total Spend ($)</h3>
+        <p>42,500</p>
+      </div>
+      <div class="card">
+        <h3>Avg Processing Time</h3>
+        <p>4.2 days</p>
+      </div>
+    </section>
+
+    <!-- Charts -->
+    <section class="charts">
+      <div class="chart-card">
+        <h3>Spend by Category</h3>
+        <canvas id="spendByCategory"></canvas>
+      </div>
+      <div class="chart-card">
+        <h3>Requests by Status</h3>
+        <canvas id="requestsByStatus"></canvas>
+      </div>
+      <div class="chart-card wide">
+        <h3>Spend Trend</h3>
+        <canvas id="spendTrend"></canvas>
+      </div>
+    </section>
+
+    <!-- Table -->
+    <section class="table-section">
+      <h3>Recent Purchase Requests</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Request ID</th>
+            <th>Department</th>
+            <th>Vendor</th>
+            <th>Amount</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>REQ001</td>
+            <td>IT</td>
+            <td>Dell</td>
+            <td>$3,500</td>
+            <td class="status approved">Approved</td>
+          </tr>
+          <tr>
+            <td>REQ002</td>
+            <td>HR</td>
+            <td>Staples</td>
+            <td>$1,200</td>
+            <td class="status pending">Pending</td>
+          </tr>
+          <tr>
+            <td>REQ003</td>
+            <td>Procurement</td>
+            <td>IBM</td>
+            <td>$5,000</td>
+            <td class="status rejected">Rejected</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
